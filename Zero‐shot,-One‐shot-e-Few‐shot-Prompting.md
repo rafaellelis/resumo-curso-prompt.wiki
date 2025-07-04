@@ -32,9 +32,15 @@ Agora crie outra legenda com estilo semelhante.
 - ✅ **Exemplo:**
 ```txt
 Exemplo 1: O que é produtividade?  
+Resposta 1: É a capacidade de produzir mais resultados com menos esforço, usando melhor os recursos disponíveis.  
+
 Exemplo 2: O que é foco?  
+Resposta 2: Foco é a habilidade de direcionar sua atenção para uma tarefa sem se distrair com estímulos externos.  
+
 Exemplo 3: O que é motivação?  
-Agora me responda: O que é disciplina?
+Resposta 3: Motivação é a energia interna que impulsiona uma pessoa a agir em direção a um objetivo.
+
+Agora me responda: O que é disciplina?  
 ```
 
 ---
