@@ -1,5 +1,3 @@
-# Os 4 Componentes de um Prompt Eficaz
-
 Este resumo traz os principais pontos abordados na aula sobre como criar prompts eficazes utilizando quatro componentes fundamentais.
 
 ---
